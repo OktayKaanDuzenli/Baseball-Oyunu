@@ -2,23 +2,25 @@
 
 Atıcı ve vurucu düellosuna odaklı üç boyutlu gece beyzbolu. Atıcıyken atış türünü ve yerini seçip bırakma anını tutturursun, vurucuyken topu okuyup sopayı yerleştirirsin. Altı uydurma takımlı sezon, kısa görevler ve ağır çekim tekrar var.
 
-Şu anki sürüm: **3.5.1**
+Şu anki sürüm: **3.5.2**
 
 ## Bu sayfada ne var
-- `oyun-3.5.1.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.5.2.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
 Oyunun kaynak kodu burada yok.
 
 ## Windows uygulaması
-1. [Releases](../../releases/latest) sayfasından `Tam-Sayim-Windows` ile başlayan zip'i indir (144 MB).
-2. Zip'i bir klasöre çıkar, `Tam Sayim.exe` dosyasını aç. Kurulum yok, internetsiz de çalışır.
-3. Uygulama imzasız olduğu için Windows ilk açılışta uyarabilir: "Ek bilgi", sonra "Yine de çalıştır".
+Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosyası yeter.
 
-Zip'i bir kez indirmek yeter. Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 13 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
+Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 13 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.5.2**
+- Vururken çıkan sarı yuvarlak her zorlukta yarı yarıya küçüldü, top yine hep içinden geçiyor.
+- Vururken ipucu yazısı top gelmeden çekiliyor, alçak topların önünü kapatmıyor.
+
 **3.5.1**
 - Windows uygulaması yeni sürümleri artık kendisi indiriyor, her seferinde zip gerekmiyor.
 - Eldiven ve sopa sesleri yeni gerçek kayıtlardan. Hızlı top eldivene daha sert ve tok oturuyor.
