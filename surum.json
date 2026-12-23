@@ -1,0 +1,12 @@
+{
+  "surum": "3.5.1",
+  "dosya": "oyun-3.5.1.html",
+  "boyut": 13094248,
+  "sha256": "39701a0c14c212b82aab4b96254dd397b7111bc092f23e5f3f39ff8964f859d9",
+  "kabuk": "3.5.1",
+  "notlar": [
+    "Windows uygulaması yeni sürümleri artık kendisi indiriyor, her seferinde zip gerekmiyor.",
+    "Eldiven ve sopa sesleri yeni gerçek kayıtlardan. Hızlı top eldivene daha sert ve tok oturuyor.",
+    "Menünün altında oynadığın sürüm yazıyor, dokununca yenilikler açılıyor."
+  ]
+}
