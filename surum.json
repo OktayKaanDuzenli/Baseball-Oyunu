@@ -1,13 +1,15 @@
 {
-  "surum": "3.5.4",
-  "dosya": "oyun-3.5.4.html",
-  "boyut": 13108541,
-  "sha256": "d11700ed4d49c9516f53eb87c1c018e40822c7526c4390716edcfb994bd6b2e5",
+  "surum": "3.6.0",
+  "dosya": "oyun-3.6.0.html",
+  "boyut": 15113563,
+  "sha256": "dccd7ea29ec2fba10a90a5a225296fbc1d5a8bb8c7d18d99db871064dbf8dba0",
   "kabuk": "3.5.1",
   "notlar": [
-    "Tam vaktinde ve topun ortasına yakın vurduğunda top artık çok daha sert gidiyor: çizgi vuruş, uzun vuruş ve home run çoğaldı. Azıcık altına vurunca top kolay havai top olmuyor.",
-    "Sert vuruşta top bütün hızıyla fırlıyor, sağdaki kartta topun kaç km/s ile çıktığı yazıyor.",
-    "Vurucular sopayı artık gerçek bir vurucu gibi tutuyor: sap iki avucun içinden geçiyor, parmaklar sarıyor, bilekler sopayla dönüyor, öndeki dirsek vuruş anında doğal duruyor.",
-    "Sopayı bırakan ya da tek elle taşıyan vurucunun boş eli gevşiyor."
+    "Altı takımın altı ayrı statı var: liman, kayalık bozkır, ışıklı köprülü koy, karlı dağ, gökdelenli şehir ve çamlı yayla. Maç ev sahibinin statında oynanır.",
+    "Yeni oyun türü, home run yarışı: üç tur, üç stat, üç rakip. Turda on savuruş var, sonuncusu altın top ve iki sayılır. Menüde Yarış sekmesinde.",
+    "Statın dışına giden home run'da kamera topun peşinden uçar. Limanda ve Yakamoz koyunda top suya düşer.",
+    "Atıcın strikeout yaptıkça tribün korkuluğa K kartı asar. Ters K, vurucu son topa bakakaldı demek.",
+    "Tribün, hakem ve statların sesi artık gerçek kayıt: uğultu, coşku, alkış, denizde dalga ve martı, yaylada cırcır böceği.",
+    "Vuruş anında vurucunun bileklerinin kırık durması düzeldi."
   ]
 }

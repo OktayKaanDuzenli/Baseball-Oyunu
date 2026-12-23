@@ -119,7 +119,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 
-Eldiven, sopa ve düşen sopa sesleri
+Eldiven, sopa, tribün, hakem, suya düşen top ve statların ortam sesleri
 Hepsi freesound.org sitesinden gerçek kayıtlar.
 "Hitting baseball w. wooden bat.wav", CGEffex, https://freesound.org/people/CGEffex/sounds/93136/
 Lisans: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
@@ -127,6 +127,16 @@ Lisans: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.or
 "baseball in mit.WAV", Josherman4, https://freesound.org/people/Josherman4/sounds/469189/ (CC0 1.0)
 "baseball bat wood drop bounce.flac", kyles, https://freesound.org/people/kyles/sounds/637200/ (CC0 1.0)
 "object falling on grass", F3ather, https://freesound.org/people/F3ather/sounds/711443/ (CC0 1.0)
+"Sports Crowd Various Sounds", FlatHill, https://freesound.org/people/FlatHill/sounds/324756/ (CC0 1.0)
+"crowd oh - disappointed.mp3", mrrap4food, https://freesound.org/people/mrrap4food/sounds/619007/ (CC0 1.0)
+"clapping group unisono", Yuval, https://freesound.org/people/Yuval/sounds/197435/ (CC0 1.0)
+"Huh-haaa! (dry)", unfa, https://freesound.org/people/unfa/sounds/213232/ (CC0 1.0)
+"HAH SHARP 1.WAV", metrostock99, https://freesound.org/people/metrostock99/sounds/345078/ (CC0 1.0)
+"Splash 1", lurpsis, https://freesound.org/people/lurpsis/sounds/444017/ (CC0 1.0)
+"Waves and seagulls", JosephSardin, https://freesound.org/people/JosephSardin/sounds/500355/ (CC0 1.0)
+"Crickets At Night - Clean sound", Defelozedd94, https://freesound.org/people/Defelozedd94/sounds/522298/ (CC0 1.0)
+"City Ambience At Night 1.wav", Joao_Janz, https://freesound.org/people/Joao_Janz/sounds/473693/ (CC0 1.0)
+"Soft Wind", florianreichelt, https://freesound.org/people/florianreichelt/sounds/459977/ (CC0 1.0)
 Değişiklikler: kayıtlar kırpıldı, düzey, tını ve perdeleri değiştirildi, oyunda birbirine karıştırılıyor.
 
 Oyuncu hareketleri
@@ -158,5 +168,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-Toprak, deri ve gökyüzü dokuları
-Poly Haven, https://polyhaven.com (CC0 1.0, kamu malı): belfast_sunset_puresky, red_laterite_soil_stones, brown_leather. Kırpıldı, renkleri ayarlandı ve küçültüldü.
+Toprak, deri, gökyüzü, statların manzaraları ve çamlar
+Poly Haven, https://polyhaven.com (CC0 1.0, kamu malı). Manzaralar: Simon's Town Harbour (Greg Zaal), Goegap Road (Greg Zaal), Small Harbor 01 (Greg Zaal), Lago d'Isola (Andreas Mischok), Homecoming Center Rooftop (Dario Barresi), Immenstädter Horn (Andreas Mischok). Gökyüzleri silindi, renkleri ve ışıkları değiştirildi; gerçek yerleri göstermek için değil, uydurma statların ufku olarak kullanılıyor. belfast_sunset_puresky, red_laterite_soil_stones, brown_leather. Kırpıldı, renkleri ayarlandı ve küçültüldü.
