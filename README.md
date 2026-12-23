@@ -2,10 +2,10 @@
 
 Atıcı ve vurucu düellosuna odaklı üç boyutlu gece beyzbolu. Atıcıyken atış türünü ve yerini seçip bırakma anını tutturursun, vurucuyken topu okuyup sopayı yerleştirirsin. Altı uydurma takımlı sezon, kısa görevler ve ağır çekim tekrar var.
 
-Şu anki sürüm: **3.5.2**
+Şu anki sürüm: **3.5.3**
 
 ## Bu sayfada ne var
-- `oyun-3.5.2.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.5.3.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -17,6 +17,10 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 13 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.5.3**
+- Ayarlar'a ve Duraklat menüsüne vuruş halkası eklendi, kapalı gelir. Açarsan vururken sarı yuvarlağın üstüne bir halka daralır, oturduğu an tıklarsın. Kolay ve Orta'da çıkar, Zor'da çıkmaz.
+- Halka açıkken rengi vaktini söyler: yeşil tam, turuncu ve kırmızı erken ya da geç.
+
 **3.5.2**
 - Vururken çıkan sarı yuvarlak her zorlukta yarı yarıya küçüldü, top yine hep içinden geçiyor.
 - Vururken ipucu yazısı top gelmeden çekiliyor, alçak topların önünü kapatmıyor.
@@ -29,11 +33,6 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 13
 **3.5.0**
 - Oyuncular göz kırpıyor, vururken odaklanıyor, home run'da gülümsüyor.
 - Tribünde iki kat daha çok farklı insan var, merkez duvarı sarmaşıkla kaplandı.
-
-**3.4.0**
-- Gerçek yüzler, kumaş formalar, yeni çim, toprak ve ışık.
-- Kritik anlarda stat kararıyor, tribün telefon ışıklarını kaldırıyor.
-- İndirilip açılan Windows uygulaması.
 
 ## Kaynaklar
 Oyunda three.js, Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, Poly Haven dokuları ve Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.

@@ -1,11 +1,11 @@
 {
-  "surum": "3.5.2",
-  "dosya": "oyun-3.5.2.html",
-  "boyut": 13094660,
-  "sha256": "21375c037688f184601ad06d160256e9e5a8adee74c80f4d74548086d2a1f5d8",
+  "surum": "3.5.3",
+  "dosya": "oyun-3.5.3.html",
+  "boyut": 13096853,
+  "sha256": "7c9dd2b4ff684bbc565c336f49021c21fbb9ead4070797ab4596e9933ffd7cb7",
   "kabuk": "3.5.1",
   "notlar": [
-    "Vururken çıkan sarı yuvarlak her zorlukta yarı yarıya küçüldü, top yine hep içinden geçiyor.",
-    "Vururken ipucu yazısı top gelmeden çekiliyor, alçak topların önünü kapatmıyor."
+    "Ayarlar'a ve Duraklat menüsüne vuruş halkası eklendi, kapalı gelir. Açarsan vururken sarı yuvarlağın üstüne bir halka daralır, oturduğu an tıklarsın. Kolay ve Orta'da çıkar, Zor'da çıkmaz.",
+    "Halka açıkken rengi vaktini söyler: yeşil tam, turuncu ve kırmızı erken ya da geç."
   ]
 }
