@@ -1,11 +1,13 @@
 {
-  "surum": "3.5.3",
-  "dosya": "oyun-3.5.3.html",
-  "boyut": 13096853,
-  "sha256": "7c9dd2b4ff684bbc565c336f49021c21fbb9ead4070797ab4596e9933ffd7cb7",
+  "surum": "3.5.4",
+  "dosya": "oyun-3.5.4.html",
+  "boyut": 13108541,
+  "sha256": "d11700ed4d49c9516f53eb87c1c018e40822c7526c4390716edcfb994bd6b2e5",
   "kabuk": "3.5.1",
   "notlar": [
-    "Ayarlar'a ve Duraklat menüsüne vuruş halkası eklendi, kapalı gelir. Açarsan vururken sarı yuvarlağın üstüne bir halka daralır, oturduğu an tıklarsın. Kolay ve Orta'da çıkar, Zor'da çıkmaz.",
-    "Halka açıkken rengi vaktini söyler: yeşil tam, turuncu ve kırmızı erken ya da geç."
+    "Tam vaktinde ve topun ortasına yakın vurduğunda top artık çok daha sert gidiyor: çizgi vuruş, uzun vuruş ve home run çoğaldı. Azıcık altına vurunca top kolay havai top olmuyor.",
+    "Sert vuruşta top bütün hızıyla fırlıyor, sağdaki kartta topun kaç km/s ile çıktığı yazıyor.",
+    "Vurucular sopayı artık gerçek bir vurucu gibi tutuyor: sap iki avucun içinden geçiyor, parmaklar sarıyor, bilekler sopayla dönüyor, öndeki dirsek vuruş anında doğal duruyor.",
+    "Sopayı bırakan ya da tek elle taşıyan vurucunun boş eli gevşiyor."
   ]
 }

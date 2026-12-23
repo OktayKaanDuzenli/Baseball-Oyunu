@@ -2,10 +2,10 @@
 
 Atıcı ve vurucu düellosuna odaklı üç boyutlu gece beyzbolu. Atıcıyken atış türünü ve yerini seçip bırakma anını tutturursun, vurucuyken topu okuyup sopayı yerleştirirsin. Altı uydurma takımlı sezon, kısa görevler ve ağır çekim tekrar var.
 
-Şu anki sürüm: **3.5.3**
+Şu anki sürüm: **3.5.4**
 
 ## Bu sayfada ne var
-- `oyun-3.5.3.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.5.4.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -17,6 +17,12 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 13 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.5.4**
+- Tam vaktinde ve topun ortasına yakın vurduğunda top artık çok daha sert gidiyor: çizgi vuruş, uzun vuruş ve home run çoğaldı. Azıcık altına vurunca top kolay havai top olmuyor.
+- Sert vuruşta top bütün hızıyla fırlıyor, sağdaki kartta topun kaç km/s ile çıktığı yazıyor.
+- Vurucular sopayı artık gerçek bir vurucu gibi tutuyor: sap iki avucun içinden geçiyor, parmaklar sarıyor, bilekler sopayla dönüyor, öndeki dirsek vuruş anında doğal duruyor.
+- Sopayı bırakan ya da tek elle taşıyan vurucunun boş eli gevşiyor.
+
 **3.5.3**
 - Ayarlar'a ve Duraklat menüsüne vuruş halkası eklendi, kapalı gelir. Açarsan vururken sarı yuvarlağın üstüne bir halka daralır, oturduğu an tıklarsın. Kolay ve Orta'da çıkar, Zor'da çıkmaz.
 - Halka açıkken rengi vaktini söyler: yeşil tam, turuncu ve kırmızı erken ya da geç.
@@ -29,10 +35,6 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 13
 - Windows uygulaması yeni sürümleri artık kendisi indiriyor, her seferinde zip gerekmiyor.
 - Eldiven ve sopa sesleri yeni gerçek kayıtlardan. Hızlı top eldivene daha sert ve tok oturuyor.
 - Menünün altında oynadığın sürüm yazıyor, dokununca yenilikler açılıyor.
-
-**3.5.0**
-- Oyuncular göz kırpıyor, vururken odaklanıyor, home run'da gülümsüyor.
-- Tribünde iki kat daha çok farklı insan var, merkez duvarı sarmaşıkla kaplandı.
 
 ## Kaynaklar
 Oyunda three.js, Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, Poly Haven dokuları ve Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.
