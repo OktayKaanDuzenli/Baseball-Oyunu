@@ -1,15 +1,14 @@
 {
-  "surum": "3.7.3",
-  "dosya": "oyun-3.7.3.html",
-  "boyut": 22041659,
-  "sha256": "342cb8cb7232a54c6e663db54700c213f98a342063be4e6037a2aa7271c09608",
+  "surum": "3.7.4",
+  "dosya": "oyun-3.7.4.html",
+  "boyut": 22048530,
+  "sha256": "b395116af23279f56b936f626e570792ce00b1006a1319e6ce1c3f5e24693c1f",
   "kabuk": "3.5.1",
   "notlar": [
-    "Saha artık düz bir kağıt gibi durmuyor: çim topraktan yüksek ve kalın kenarlı, toprakta krampon izleri ve küçük çukurlar var. Top eskisi gibi sekiyor.",
-    "Tutucunun arkasındaki çim atıcının yanındaki kadar ayrıntılı. Kamera topu izlerken dış sahanın çimi de dokusunu kaybetmiyor.",
-    "Vuruştan sonra başa sarınca vurucu ilk kareden duruşunda, sopayı yamuk tutmuyor.",
-    "Tişörtün kol ağzından bakınca içi boş görünmüyor.",
-    "Metal sopanın sesi baştan yapıldı: tam vuruş tok ve uzun çınlıyor, kenardan vurunca ince ve kısa. Hepsi gerçek kayıt.",
-    "Oyuncular bir anda yer değiştirmiyor: atış başlarken vurucu ve atıcı, top elden çıkarken hakem sıçrıyordu. Hareket eden oyuncunun kenarı da artık temiz."
+    "Savunmacıların atışları hep aynı değil: bazen alçak geliyor, bazen bir kez sekip eldivene giriyor, bazen yüksek ya da yandan savruluyor.",
+    "Karşılayan oyuncu topa göre tutuyor: alçak topta eğiliyor, sekeni yerden topluyor, yüksek topa uzanıyor. Oyunun sonucu değişmiyor.",
+    "Çok erken ya da çok geç savuran vurucu arada bir sendeliyor: öne kaçıyor, geriye gidiyor, dizinin üstüne iniyor. Altı ayrı biçimi var, aynısı üst üste gelmiyor.",
+    "Tam zamanında vurulan topta ağırlık sopaya geçiyor: ön bacak kilitleniyor, kalça topa dönüyor, arka topuk kalkıyor.",
+    "Kutudan çıkan vurucu yürürken yerinde birden sıradaki vurucu belirmiyor, arada kısa bir geçiş var."
   ]
 }
