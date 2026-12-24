@@ -1,14 +1,15 @@
 {
-  "surum": "3.7.2",
-  "dosya": "oyun-3.7.2.html",
-  "boyut": 22000941,
-  "sha256": "794472e0589ec13f21ba840fe489955d7164b402e0abc17a0759fe34da1a6c27",
+  "surum": "3.7.3",
+  "dosya": "oyun-3.7.3.html",
+  "boyut": 22041659,
+  "sha256": "342cb8cb7232a54c6e663db54700c213f98a342063be4e6037a2aa7271c09608",
   "kabuk": "3.5.1",
   "notlar": [
-    "Atış yaparken strike bölgesi ekrandan kalkıyor, yalnız küçülen yuvarlak kalıyor. Nişan alırken bölge yine görünüyor.",
-    "Tutucunun eldivenindeki kesik çizgili yuvarlak kalktı. Hedefi eldivenin kendisi gösteriyor.",
-    "Eldivenler açıkken de çukur duruyor, parmakları içe kıvrık. Üçü de biraz küçüldü.",
-    "Koşucular kalede keskin köşe dönmüyor: dışa açılıyor, çantaya basıyor ve yay çizerek dönüyor.",
-    "Çim, çizgi ve tel gibi ince şeylerin kenarı titremiyor. Hafif, Orta ve Yüksek görüntüde geçerli."
+    "Saha artık düz bir kağıt gibi durmuyor: çim topraktan yüksek ve kalın kenarlı, toprakta krampon izleri ve küçük çukurlar var. Top eskisi gibi sekiyor.",
+    "Tutucunun arkasındaki çim atıcının yanındaki kadar ayrıntılı. Kamera topu izlerken dış sahanın çimi de dokusunu kaybetmiyor.",
+    "Vuruştan sonra başa sarınca vurucu ilk kareden duruşunda, sopayı yamuk tutmuyor.",
+    "Tişörtün kol ağzından bakınca içi boş görünmüyor.",
+    "Metal sopanın sesi baştan yapıldı: tam vuruş tok ve uzun çınlıyor, kenardan vurunca ince ve kısa. Hepsi gerçek kayıt.",
+    "Oyuncular bir anda yer değiştirmiyor: atış başlarken vurucu ve atıcı, top elden çıkarken hakem sıçrıyordu. Hareket eden oyuncunun kenarı da artık temiz."
   ]
 }

@@ -224,6 +224,8 @@ Sesler
 Oyundaki seslerin hepsi freesound.org sitesinden gerçek kayıtlar.
 "Hitting baseball w. wooden bat.wav", CGEffex, https://freesound.org/people/CGEffex/sounds/93136/
 Lisans: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+"Aluminium baseball bat impacts", shadoWisp, https://freesound.org/people/shadoWisp/sounds/252044/
+Lisans: Creative Commons Attribution 3.0 (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/
 "Baseball Into Glove.aif", keus92, https://freesound.org/people/keus92/sounds/432502/ (CC0 1.0)
 "baseball in mit.WAV", Josherman4, https://freesound.org/people/Josherman4/sounds/469189/ (CC0 1.0)
 "baseball bat wood drop bounce.flac", kyles, https://freesound.org/people/kyles/sounds/637200/ (CC0 1.0)
@@ -238,6 +240,7 @@ Lisans: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.or
 "Crickets At Night - Clean sound", Defelozedd94, https://freesound.org/people/Defelozedd94/sounds/522298/ (CC0 1.0)
 "City Ambience At Night 1.wav", Joao_Janz, https://freesound.org/people/Joao_Janz/sounds/473693/ (CC0 1.0)
 "Soft Wind", florianreichelt, https://freesound.org/people/florianreichelt/sounds/459977/ (CC0 1.0)
+"Baseball Riverside Park AUGUST 27 2022.WAV", kvgarlic, https://freesound.org/people/kvgarlic/sounds/649722/ (CC0 1.0)
 "SOUND EFFECT BASEBALL GAME.wav", cpark12, https://freesound.org/people/cpark12/sounds/634512/ (CC0 1.0)
 "Bat_hit2", hashtagsmcgee, https://freesound.org/people/hashtagsmcgee/sounds/851452/ (CC0 1.0)
 "aluminum baseball bat falling on concrete.wav", pointnemoprod, https://freesound.org/people/pointnemoprod/sounds/693243/ (CC0 1.0)
