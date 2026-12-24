@@ -2,10 +2,10 @@
 
 Atıcı ve vurucu düellosuna odaklı üç boyutlu beyzbol oyunu. Atıcıyken atış türünü ve yerini seçip bırakma anını tutturursun, vurucuyken topu okuyup sopayı yerleştirirsin. Altı uydurma takım, her birinin kendi statı, sezon, home run yarışı, kısa görevler ve ağır çekim tekrar var.
 
-Şu anki sürüm: **3.7.1**
+Şu anki sürüm: **3.7.2**
 
 ## Bu sayfada ne var
-- `oyun-3.7.1.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.7.2.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -17,6 +17,13 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.7.2**
+- Atış yaparken strike bölgesi ekrandan kalkıyor, yalnız küçülen yuvarlak kalıyor. Nişan alırken bölge yine görünüyor.
+- Tutucunun eldivenindeki kesik çizgili yuvarlak kalktı. Hedefi eldivenin kendisi gösteriyor.
+- Eldivenler açıkken de çukur duruyor, parmakları içe kıvrık. Üçü de biraz küçüldü.
+- Koşucular kalede keskin köşe dönmüyor: dışa açılıyor, çantaya basıyor ve yay çizerek dönüyor.
+- Çim, çizgi ve tel gibi ince şeylerin kenarı titremiyor. Hafif, Orta ve Yüksek görüntüde geçerli.
+
 **3.7.1**
 - Oyuncuların yüzleri baştan yapıldı: her takımda on iki ayrı yüz var, artık kimse kimsenin ikizi değil.
 - Saç, kaş, sakal ve kirpikler tek tek kıldan. Bıyıklı, sakallı, kirli sakallı ve tıraşlı oyuncular var.
@@ -39,14 +46,6 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22
 - Bütün ses efektleri gerçek kayıt oldu: savurma, topun toprağa düşmesi, org, kalp atışı, havai fişek ve düğmeler de.
 - Sesler artık patlamıyor. Hafif vuruşla sert vuruş, yavaş topla hızlı top birbirinden ayrılıyor.
 - Yankı gerçek bir açık hava kaydından geliyor, vuruşların arkasındaki hışırtı gitti.
-
-**3.6.0**
-- Altı takımın altı ayrı statı var: liman, kayalık bozkır, ışıklı köprülü koy, karlı dağ, gökdelenli şehir ve çamlı yayla. Maç ev sahibinin statında oynanır.
-- Yeni oyun türü, home run yarışı: üç tur, üç stat, üç rakip. Turda on savuruş var, sonuncusu altın top ve iki sayılır. Menüde Yarış sekmesinde.
-- Statın dışına giden home run'da kamera topun peşinden uçar. Limanda ve Yakamoz koyunda top suya düşer.
-- Atıcın strikeout yaptıkça tribün korkuluğa K kartı asar. Ters K, vurucu son topa bakakaldı demek.
-- Tribün, hakem ve statların sesi artık gerçek kayıt: uğultu, coşku, alkış, denizde dalga ve martı, yaylada cırcır böceği.
-- Vuruş anında vurucunun bileklerinin kırık durması düzeldi.
 
 ## Kaynaklar
 Oyunda three.js, Saira ve Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, lamont-media'nın taradığı beyzbol eldiveni, Poly Haven dokuları ve manzaraları ile Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.

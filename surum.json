@@ -1,14 +1,14 @@
 {
-  "surum": "3.7.1",
-  "dosya": "oyun-3.7.1.html",
-  "boyut": 21991168,
-  "sha256": "944e0b8702cddb21a87e61f3fdc45408ba2cb39a774a04620317607085d21a42",
+  "surum": "3.7.2",
+  "dosya": "oyun-3.7.2.html",
+  "boyut": 22000941,
+  "sha256": "794472e0589ec13f21ba840fe489955d7164b402e0abc17a0759fe34da1a6c27",
   "kabuk": "3.5.1",
   "notlar": [
-    "Oyuncuların yüzleri baştan yapıldı: her takımda on iki ayrı yüz var, artık kimse kimsenin ikizi değil.",
-    "Saç, kaş, sakal ve kirpikler tek tek kıldan. Bıyıklı, sakallı, kirli sakallı ve tıraşlı oyuncular var.",
-    "Gözler canlandı: iris ve ıslak parıltı var, oyuncular topa bakıyor ve göz kırpıyor.",
-    "Deri artık plastik gibi parlamıyor. Boyun inceldi, formanın altına takım renginde tişört geldi.",
-    "Yüzdeki ve şapkadaki sert gölge kenarları temizlendi. Oyuncu kartlarındaki portreler de yeni yüzlerle."
+    "Atış yaparken strike bölgesi ekrandan kalkıyor, yalnız küçülen yuvarlak kalıyor. Nişan alırken bölge yine görünüyor.",
+    "Tutucunun eldivenindeki kesik çizgili yuvarlak kalktı. Hedefi eldivenin kendisi gösteriyor.",
+    "Eldivenler açıkken de çukur duruyor, parmakları içe kıvrık. Üçü de biraz küçüldü.",
+    "Koşucular kalede keskin köşe dönmüyor: dışa açılıyor, çantaya basıyor ve yay çizerek dönüyor.",
+    "Çim, çizgi ve tel gibi ince şeylerin kenarı titremiyor. Hafif, Orta ve Yüksek görüntüde geçerli."
   ]
 }
