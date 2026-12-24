@@ -1,15 +1,15 @@
 {
-  "surum": "3.6.0",
-  "dosya": "oyun-3.6.0.html",
-  "boyut": 15113563,
-  "sha256": "dccd7ea29ec2fba10a90a5a225296fbc1d5a8bb8c7d18d99db871064dbf8dba0",
+  "surum": "3.7.0",
+  "dosya": "oyun-3.7.0.html",
+  "boyut": 19060761,
+  "sha256": "2c93459c1d0029d8fb6d4cc57308e9661e0ddec0b0fb748e90fe7664cf8840d5",
   "kabuk": "3.5.1",
   "notlar": [
-    "Altı takımın altı ayrı statı var: liman, kayalık bozkır, ışıklı köprülü koy, karlı dağ, gökdelenli şehir ve çamlı yayla. Maç ev sahibinin statında oynanır.",
-    "Yeni oyun türü, home run yarışı: üç tur, üç stat, üç rakip. Turda on savuruş var, sonuncusu altın top ve iki sayılır. Menüde Yarış sekmesinde.",
-    "Statın dışına giden home run'da kamera topun peşinden uçar. Limanda ve Yakamoz koyunda top suya düşer.",
-    "Atıcın strikeout yaptıkça tribün korkuluğa K kartı asar. Ters K, vurucu son topa bakakaldı demek.",
-    "Tribün, hakem ve statların sesi artık gerçek kayıt: uğultu, coşku, alkış, denizde dalga ve martı, yaylada cırcır böceği.",
-    "Vuruş anında vurucunun bileklerinin kırık durması düzeldi."
+    "Arayüz baştan yapıldı: stadın elle çevrilen skor tabelası gibi. Menülerde ok tuşları ve Enter da çalışıyor.",
+    "Oyuncu kartlarında ve home run anında oyuncunun kendi yüzü var. Altı takımın arması yeniden çizildi.",
+    "Grafikler yenilendi: maç gün batımında başlıyor, güneş batınca projektörler yanıyor. İstersen Ayarlar'da Görünüm bölümünden eskisine dönersin.",
+    "Gündüz ve yağmurlu gece maçları geldi. Ayarlar'da Maç havası bölümünden seçilir, Karışık'ta her maç değişir.",
+    "Maç sonunda bütün vuruşların sahanın üstünde duruyor, maçın oyuncusu seçiliyor.",
+    "Ön sıralarda topu izleyen, coşunca ayağa kalkan üç boyutlu seyirciler var. Duvara çarpan topun ve kaleye kayan koşucunun sesi duyuluyor."
   ]
 }
