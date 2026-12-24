@@ -1,15 +1,14 @@
 {
-  "surum": "3.7.0",
-  "dosya": "oyun-3.7.0.html",
-  "boyut": 19060761,
-  "sha256": "2c93459c1d0029d8fb6d4cc57308e9661e0ddec0b0fb748e90fe7664cf8840d5",
+  "surum": "3.7.1",
+  "dosya": "oyun-3.7.1.html",
+  "boyut": 21991168,
+  "sha256": "944e0b8702cddb21a87e61f3fdc45408ba2cb39a774a04620317607085d21a42",
   "kabuk": "3.5.1",
   "notlar": [
-    "Arayüz baştan yapıldı: stadın elle çevrilen skor tabelası gibi. Menülerde ok tuşları ve Enter da çalışıyor.",
-    "Oyuncu kartlarında ve home run anında oyuncunun kendi yüzü var. Altı takımın arması yeniden çizildi.",
-    "Grafikler yenilendi: maç gün batımında başlıyor, güneş batınca projektörler yanıyor. İstersen Ayarlar'da Görünüm bölümünden eskisine dönersin.",
-    "Gündüz ve yağmurlu gece maçları geldi. Ayarlar'da Maç havası bölümünden seçilir, Karışık'ta her maç değişir.",
-    "Maç sonunda bütün vuruşların sahanın üstünde duruyor, maçın oyuncusu seçiliyor.",
-    "Ön sıralarda topu izleyen, coşunca ayağa kalkan üç boyutlu seyirciler var. Duvara çarpan topun ve kaleye kayan koşucunun sesi duyuluyor."
+    "Oyuncuların yüzleri baştan yapıldı: her takımda on iki ayrı yüz var, artık kimse kimsenin ikizi değil.",
+    "Saç, kaş, sakal ve kirpikler tek tek kıldan. Bıyıklı, sakallı, kirli sakallı ve tıraşlı oyuncular var.",
+    "Gözler canlandı: iris ve ıslak parıltı var, oyuncular topa bakıyor ve göz kırpıyor.",
+    "Deri artık plastik gibi parlamıyor. Boyun inceldi, formanın altına takım renginde tişört geldi.",
+    "Yüzdeki ve şapkadaki sert gölge kenarları temizlendi. Oyuncu kartlarındaki portreler de yeni yüzlerle."
   ]
 }
