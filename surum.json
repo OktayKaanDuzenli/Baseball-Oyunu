@@ -1,14 +1,15 @@
 {
-  "surum": "3.7.4",
-  "dosya": "oyun-3.7.4.html",
-  "boyut": 22048530,
-  "sha256": "b395116af23279f56b936f626e570792ce00b1006a1319e6ce1c3f5e24693c1f",
+  "surum": "3.8.0",
+  "dosya": "oyun-3.8.0.html",
+  "boyut": 22076248,
+  "sha256": "260139fc3d3ed6cdb9a58b843e2d4bb558568c4ba54ec31645fe0ca8e647285d",
   "kabuk": "3.5.1",
   "notlar": [
-    "Savunmacıların atışları hep aynı değil: bazen alçak geliyor, bazen bir kez sekip eldivene giriyor, bazen yüksek ya da yandan savruluyor.",
-    "Karşılayan oyuncu topa göre tutuyor: alçak topta eğiliyor, sekeni yerden topluyor, yüksek topa uzanıyor. Oyunun sonucu değişmiyor.",
-    "Çok erken ya da çok geç savuran vurucu arada bir sendeliyor: öne kaçıyor, geriye gidiyor, dizinin üstüne iniyor. Altı ayrı biçimi var, aynısı üst üste gelmiyor.",
-    "Tam zamanında vurulan topta ağırlık sopaya geçiyor: ön bacak kilitleniyor, kalça topa dönüyor, arka topuk kalkıyor.",
-    "Kutudan çıkan vurucu yürürken yerinde birden sıradaki vurucu belirmiyor, arada kısa bir geçiş var."
+    "Beş yeni atış: iki dikişli, süpüren, mermi, düşen ve ters top. Toplam 13 tür var, hepsi kendine göre dönüyor ve kırılıyor.",
+    "Topun nereye gideceğini zamanlaman, sopanın neresiyle vurduğun ve atışın falsosu birlikte belirliyor. Kayan topa vurunca top da yana kıvrılıyor.",
+    "Vurulan top nadiren dümdüz gidiyor: az ya da çok kıvrılıyor, yükselip asılı kalıyor, bazen birden kırılıyor.",
+    "Yavaş topa kötü vurursan top güçsüz çıkıp yalpalıyor. Çiti aşan bazı topların home run sayılmaması da düzeldi.",
+    "Statlara çelik iskeletli skor tabelası, saat, ışık kuleleri, basın katı, dolu yedek kulübeleri ve çitte metre yazıları geldi.",
+    "Atışı sayı tuşlarıyla ya da fare tekerleğiyle seçebilirsin. Atış antrenmanında 13 türün hepsi elinde."
   ]
 }
