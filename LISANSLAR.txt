@@ -1,4 +1,4 @@
-Tam Sayım. Kullanılan açık kaynaklar:
+Baseball. Kullanılan açık kaynaklar:
 
 three.js
 The MIT License

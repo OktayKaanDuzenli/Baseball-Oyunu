@@ -1,15 +1,19 @@
 {
-  "surum": "3.8.0",
-  "dosya": "oyun-3.8.0.html",
-  "boyut": 22076248,
-  "sha256": "260139fc3d3ed6cdb9a58b843e2d4bb558568c4ba54ec31645fe0ca8e647285d",
+  "surum": "3.9.0",
+  "dosya": "oyun-3.9.0.html",
+  "boyut": 22198300,
+  "sha256": "30685d5a9673de2ea0d8af3fc457b09a0af83c3afe01d4aec7847aa8ed8eb51f",
   "kabuk": "3.5.1",
   "notlar": [
-    "Beş yeni atış: iki dikişli, süpüren, mermi, düşen ve ters top. Toplam 13 tür var, hepsi kendine göre dönüyor ve kırılıyor.",
-    "Topun nereye gideceğini zamanlaman, sopanın neresiyle vurduğun ve atışın falsosu birlikte belirliyor. Kayan topa vurunca top da yana kıvrılıyor.",
-    "Vurulan top nadiren dümdüz gidiyor: az ya da çok kıvrılıyor, yükselip asılı kalıyor, bazen birden kırılıyor.",
-    "Yavaş topa kötü vurursan top güçsüz çıkıp yalpalıyor. Çiti aşan bazı topların home run sayılmaması da düzeldi.",
-    "Statlara çelik iskeletli skor tabelası, saat, ışık kuleleri, basın katı, dolu yedek kulübeleri ve çitte metre yazıları geldi.",
-    "Atışı sayı tuşlarıyla ya da fare tekerleğiyle seçebilirsin. Atış antrenmanında 13 türün hepsi elinde."
+    "Oyun artık İngilizce de oynanıyor: Ayarlar'da Dil bölümünden Türkçe ya da English seçilir. Maçın ortasında da değiştirebilirsin.",
+    "Menüler, ipuçları, sezon haberleri, rakip defteri, anlatım ve bu yenilikler listesi gerçek beyzbol İngilizcesiyle yazıldı.",
+    "Sesli anlatım İngilizcede bilgisayarının İngilizce sesiyle okur. Stattaki tabela da İngilizcede R, H ve E yazar.",
+    "Oyuncu, takım ve stat adları iki dilde de aynı. Kayıtların, sezonun ve ayarların olduğu gibi duruyor."
+  ],
+  "notlarEn": [
+    "You can now play in English: choose Türkçe or English under Dil / Language in Settings, even in the middle of a game.",
+    "Menus, hints, season news, the rivals' books, the commentary and this list are all written in real baseball English.",
+    "Spoken commentary uses your computer's English voice, and the scoreboard in the park shows R, H and E.",
+    "Player, team and ballpark names are the same in both languages. Your saves, season and settings stay as they are."
   ]
 }
