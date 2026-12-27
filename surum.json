@@ -1,19 +1,21 @@
 {
-  "surum": "3.9.0",
-  "dosya": "oyun-3.9.0.html",
-  "boyut": 22198300,
-  "sha256": "30685d5a9673de2ea0d8af3fc457b09a0af83c3afe01d4aec7847aa8ed8eb51f",
+  "surum": "3.9.1",
+  "dosya": "oyun-3.9.1.html",
+  "boyut": 22201989,
+  "sha256": "d63d0735286a23866d4dfa75527bec8cd7c0c6f5c655ad1fed9bd4934e021265",
   "kabuk": "3.5.1",
   "notlar": [
-    "Oyun artık İngilizce de oynanıyor: Ayarlar'da Dil bölümünden Türkçe ya da English seçilir. Maçın ortasında da değiştirebilirsin.",
-    "Menüler, ipuçları, sezon haberleri, rakip defteri, anlatım ve bu yenilikler listesi gerçek beyzbol İngilizcesiyle yazıldı.",
-    "Sesli anlatım İngilizcede bilgisayarının İngilizce sesiyle okur. Stattaki tabela da İngilizcede R, H ve E yazar.",
-    "Oyuncu, takım ve stat adları iki dilde de aynı. Kayıtların, sezonun ve ayarların olduğu gibi duruyor."
+    "Oyuncuların kolları artık hep bükük durmuyor: savunmacılar ve hakemler kollarını yanda rahat sarkıtıyor, işaret verirken kol düz uzanıyor.",
+    "Tutucu bir kez yerleşiyor, tek bir yer gösteriyor ve top gelene kadar eldivenini orada tutuyor.",
+    "Vuruş kamerası tutucunun göz hizasına indi: düz gelen top ekranda aynı yükseklikte kalıyor, aşağı kırılan topun düşüşü açıkça görünüyor.",
+    "Savunmacıların atışı baştan yapıldı: önce adım ve kalça, sonra omuz ve kol dönüyor, el topu en hızlı anında bırakıyor. Yakına yumuşak atıyorlar.",
+    "Hızlı top adı geri geldi, her atıcıda var ve düğmelerde ilk sırada. İki dikişli top ayrı bir atış olarak duruyor."
   ],
   "notlarEn": [
-    "You can now play in English: choose Türkçe or English under Dil / Language in Settings, even in the middle of a game.",
-    "Menus, hints, season news, the rivals' books, the commentary and this list are all written in real baseball English.",
-    "Spoken commentary uses your computer's English voice, and the scoreboard in the park shows R, H and E.",
-    "Player, team and ballpark names are the same in both languages. Your saves, season and settings stay as they are."
+    "Players no longer stand with bent elbows: fielders and umpires let their arms hang, and an umpire's arm goes out straight on a signal.",
+    "The catcher settles once, shows one spot and keeps the mitt there until the pitch is on its way.",
+    "The batting camera is down at the catcher's eye level: a straight pitch stays level on the screen, and one that breaks down clearly drops.",
+    "Fielders have a new throw: the step and the hips lead, the shoulder and arm follow, and the ball leaves the hand at full speed. Short tosses are soft.",
+    "The fastball is called Fastball again, every pitcher throws one, and it is the first button. The two-seam is still its own pitch."
   ]
 }
