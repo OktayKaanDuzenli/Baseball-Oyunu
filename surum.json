@@ -1,21 +1,19 @@
 {
-  "surum": "3.9.1",
-  "dosya": "oyun-3.9.1.html",
-  "boyut": 22201989,
-  "sha256": "d63d0735286a23866d4dfa75527bec8cd7c0c6f5c655ad1fed9bd4934e021265",
+  "surum": "3.10.0",
+  "dosya": "oyun-3.10.0.html",
+  "boyut": 22237942,
+  "sha256": "77da886468982b35fe147190f652ff7e3618dc3d5a98def52de4a512cd60332c",
   "kabuk": "3.5.1",
   "notlar": [
-    "Oyuncuların kolları artık hep bükük durmuyor: savunmacılar ve hakemler kollarını yanda rahat sarkıtıyor, işaret verirken kol düz uzanıyor.",
-    "Tutucu bir kez yerleşiyor, tek bir yer gösteriyor ve top gelene kadar eldivenini orada tutuyor.",
-    "Vuruş kamerası tutucunun göz hizasına indi: düz gelen top ekranda aynı yükseklikte kalıyor, aşağı kırılan topun düşüşü açıkça görünüyor.",
-    "Savunmacıların atışı baştan yapıldı: önce adım ve kalça, sonra omuz ve kol dönüyor, el topu en hızlı anında bırakıyor. Yakına yumuşak atıyorlar.",
-    "Hızlı top adı geri geldi, her atıcıda var ve düğmelerde ilk sırada. İki dikişli top ayrı bir atış olarak duruyor."
+    "Yeni tekrar, \"Aynı yol, iki atış\": strikeout'tan sonra zaman vurucunun karar anında donuyor, kamera havadaki iki topun çevresini dolaşıyor.",
+    "İki top o ana kadar aynı yoldan geliyor, sonra ayrılıyor. Aradaki farkı santim santim görüyorsun. Tıklayınca geçer.",
+    "Vuran sensen bir dahakine ne yapacağını da söylüyor: biraz bekle ya da sopayı erken başlat.",
+    "Tekrar biterken kamera artık bir an için başka yere sıçramıyor."
   ],
   "notlarEn": [
-    "Players no longer stand with bent elbows: fielders and umpires let their arms hang, and an umpire's arm goes out straight on a signal.",
-    "The catcher settles once, shows one spot and keeps the mitt there until the pitch is on its way.",
-    "The batting camera is down at the catcher's eye level: a straight pitch stays level on the screen, and one that breaks down clearly drops.",
-    "Fielders have a new throw: the step and the hips lead, the shoulder and arm follow, and the ball leaves the hand at full speed. Short tosses are soft.",
-    "The fastball is called Fastball again, every pitcher throws one, and it is the first button. The two-seam is still its own pitch."
+    "New replay, \"One path, two pitches\": after a strikeout time freezes at the batter's decision point and the camera circles the two balls in the air.",
+    "Up to that moment both balls travel the same path, then they split. You watch the gap grow centimeter by centimeter. Click to skip.",
+    "If you were batting, it also tells you what to do next time: wait on it, or start the bat early.",
+    "The camera no longer jumps elsewhere for a moment as a replay ends."
   ]
 }

@@ -264,7 +264,7 @@ Değişiklikler: kayıtlar kırpıldı, düzey, tını ve perdeleri değiştiril
 
 Oyuncu hareketleri
 Hareketler: Adobe Mixamo, https://www.mixamo.com (oyunun iskeletine çevrilmiş poz verisi; ham dosyalar bu sayfada yoktur)
-Koşu ve yürüyüş: Carnegie Mellon Üniversitesi hareket arşivi, http://mocap.cs.cmu.edu (serbestçe kullanılıp değiştirilebilir). The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. BVH çevirisi: B. Hahne
+Koşu, yürüyüş ve ayakta bekleyiş: Carnegie Mellon Üniversitesi hareket arşivi, http://mocap.cs.cmu.edu (serbestçe kullanılıp değiştirilebilir). The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. BVH çevirisi: B. Hahne
 
 Yüzler, eller, forma kumaşı, krampon ve seyirciler
 Microsoft Rocketbox avatar kitaplığı, https://github.com/microsoft/Microsoft-Rocketbox (kırpıldı, yeniden oturtuldu, üzerindeki yazı ve işaretler kaldırıldı)
