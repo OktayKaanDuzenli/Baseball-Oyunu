@@ -4,10 +4,10 @@ Atıcı ve vurucu düellosuna odaklı üç boyutlu beyzbol oyunu. Atıcıyken at
 
 *A 3D baseball game built around the duel between pitcher and batter, in Turkish and English. To play in English, open the game and choose English under Ayarlar, Dil / Language.*
 
-Şu anki sürüm: **3.10.0**
+Şu anki sürüm: **3.10.1**
 
 ## Bu sayfada ne var
-- `oyun-3.10.0.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.10.1.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -19,6 +19,14 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.10.1**
+- Hareketlerin ortak temeli yenilendi: kollar artık gerçek kayıtlardaki kadar açılıyor, koşarken her adımda sallanıyor. Hep bükük duran dirseklerin nedeni buydu.
+- Savuruşta kollar topa uzanıyor, sopa bırakılırken el ve dirsek titremiyor. Kolların bedenin içine girdiği kareler 30 kat azaldı.
+- Savunmacılar koşarken eğiliyor, topu alıyor ve doğrulurken atıyor. Top eldivenin cebine oturuyor ve atan ele kadar orada kalıyor. Tutucu alçak atışta topun önüne iniyor.
+- Kayma gerçek kayıttan baştan yapıldı. Savunmacı kayan koşucuya eldiveniyle dokunuyor, dalan oyuncu topu cebinde tutuyor.
+- Koşuda diz yana savrulmuyor, ayak yere çakılmıyor. Koşan oyuncu birkaç adımda yavaşlıyor. Atış aralarında yerine kayarak değil yürüyerek dönüyor.
+- Vuruş kamerası strike zone'un ortasından bakıyor, zone biraz daha büyük görünüyor. Vuruşun zorluğu aynı.
+
 **3.10.0**
 - Yeni tekrar, "Aynı yol, iki atış": strikeout'tan sonra zaman vurucunun karar anında donuyor, kamera havadaki iki topun çevresini dolaşıyor.
 - İki top o ana kadar aynı yoldan geliyor, sonra ayrılıyor. Aradaki farkı santim santim görüyorsun. Tıklayınca geçer.
@@ -38,12 +46,6 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22
 - Vuruş kamerası tutucunun göz hizasına indi: düz gelen top ekranda aynı yükseklikte kalıyor, aşağı kırılan topun düşüşü açıkça görünüyor.
 - Savunmacıların atışı baştan yapıldı: önce adım ve kalça, sonra omuz ve kol dönüyor, el topu en hızlı anında bırakıyor. Yakına yumuşak atıyorlar.
 - Hızlı top adı geri geldi, her atıcıda var ve düğmelerde ilk sırada. İki dikişli top ayrı bir atış olarak duruyor.
-
-**3.9.0**
-- Oyun artık İngilizce de oynanıyor: Ayarlar'da Dil bölümünden Türkçe ya da English seçilir. Maçın ortasında da değiştirebilirsin.
-- Menüler, ipuçları, sezon haberleri, rakip defteri, anlatım ve bu yenilikler listesi gerçek beyzbol İngilizcesiyle yazıldı.
-- Sesli anlatım İngilizcede bilgisayarının İngilizce sesiyle okur. Stattaki tabela da İngilizcede R, H ve E yazar.
-- Oyuncu, takım ve stat adları iki dilde de aynı. Kayıtların, sezonun ve ayarların olduğu gibi duruyor.
 
 ## Kaynaklar
 Oyunda three.js, Saira ve Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, lamont-media'nın taradığı beyzbol eldiveni, Poly Haven dokuları ve manzaraları ile Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.

@@ -1,19 +1,23 @@
 {
-  "surum": "3.10.0",
-  "dosya": "oyun-3.10.0.html",
-  "boyut": 22237942,
-  "sha256": "77da886468982b35fe147190f652ff7e3618dc3d5a98def52de4a512cd60332c",
+  "surum": "3.10.1",
+  "dosya": "oyun-3.10.1.html",
+  "boyut": 22266661,
+  "sha256": "6670fb3a153b3607a25cb7ae2196e0132d0f96bf2bf7b6fe1a1c2687c79ab4bb",
   "kabuk": "3.5.1",
   "notlar": [
-    "Yeni tekrar, \"Aynı yol, iki atış\": strikeout'tan sonra zaman vurucunun karar anında donuyor, kamera havadaki iki topun çevresini dolaşıyor.",
-    "İki top o ana kadar aynı yoldan geliyor, sonra ayrılıyor. Aradaki farkı santim santim görüyorsun. Tıklayınca geçer.",
-    "Vuran sensen bir dahakine ne yapacağını da söylüyor: biraz bekle ya da sopayı erken başlat.",
-    "Tekrar biterken kamera artık bir an için başka yere sıçramıyor."
+    "Hareketlerin ortak temeli yenilendi: kollar artık gerçek kayıtlardaki kadar açılıyor, koşarken her adımda sallanıyor. Hep bükük duran dirseklerin nedeni buydu.",
+    "Savuruşta kollar topa uzanıyor, sopa bırakılırken el ve dirsek titremiyor. Kolların bedenin içine girdiği kareler 30 kat azaldı.",
+    "Savunmacılar koşarken eğiliyor, topu alıyor ve doğrulurken atıyor. Top eldivenin cebine oturuyor ve atan ele kadar orada kalıyor. Tutucu alçak atışta topun önüne iniyor.",
+    "Kayma gerçek kayıttan baştan yapıldı. Savunmacı kayan koşucuya eldiveniyle dokunuyor, dalan oyuncu topu cebinde tutuyor.",
+    "Koşuda diz yana savrulmuyor, ayak yere çakılmıyor. Koşan oyuncu birkaç adımda yavaşlıyor. Atış aralarında yerine kayarak değil yürüyerek dönüyor.",
+    "Vuruş kamerası strike zone'un ortasından bakıyor, zone biraz daha büyük görünüyor. Vuruşun zorluğu aynı."
   ],
   "notlarEn": [
-    "New replay, \"One path, two pitches\": after a strikeout time freezes at the batter's decision point and the camera circles the two balls in the air.",
-    "Up to that moment both balls travel the same path, then they split. You watch the gap grow centimeter by centimeter. Click to skip.",
-    "If you were batting, it also tells you what to do next time: wait on it, or start the bat early.",
-    "The camera no longer jumps elsewhere for a moment as a replay ends."
+    "The base under every movement is new: arms now open as far as in real recordings and swing with each stride. That was why elbows always looked bent.",
+    "In the swing the arms reach for the ball, and hand and elbow no longer tremble as the bat is dropped. Frames where an arm cuts into the body are 30 times fewer.",
+    "Fielders bend on the run, take the ball and throw as they come up. The ball sits in the pocket and stays there until the throwing hand takes it. The catcher drops in front of low pitches.",
+    "Slides are rebuilt from a real recording. The fielder tags the sliding runner with the glove, and a diving player holds the ball in the pocket.",
+    "Knees no longer flick sideways and feet no longer snap to the ground. Running players slow down over a few steps. Between pitches they walk back instead of gliding.",
+    "The batting camera looks from the middle of the strike zone and the zone appears a little larger. Hitting is as hard as before."
   ]
 }
