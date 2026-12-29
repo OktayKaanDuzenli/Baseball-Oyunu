@@ -1,21 +1,23 @@
 {
-  "surum": "3.10.2",
-  "dosya": "oyun-3.10.2.html",
-  "boyut": 22276761,
-  "sha256": "00e60d99c5450b0dc67c359e97184685aae8992e12e5b2590a12a395bae99cbe",
+  "surum": "3.10.3",
+  "dosya": "oyun-3.10.3.html",
+  "boyut": 22282647,
+  "sha256": "377d12a502e87ffe0d0f8cfcd89104c17bc31719a87b7ec5727eca551b8e3d2e",
   "kabuk": "3.5.1",
   "notlar": [
-    "Tutucu hedefin tam arkasına çömeliyor, bacağı yana uzanmıyor. Eldiveni bütün hedef yerlerinde atıcıya bakıyor.",
-    "Oyuncular olduğu yerde küçük küçük basarak dönmüyor: topu önce başlarıyla izliyor, sonra bir iki adımda dönüyor.",
-    "Atışa erken basarsan basışın kaybolmuyor. Herkes yerini alınca atış kendisi başlıyor.",
-    "Hakemin elleri beline düzgün oturuyor. Elini beline koyan oyuncularda da öyle.",
-    "Vurucunun kaskında, atıcıya bakan yanağı koruyan bir parça var. Bazı vurucular ön dirseğine dirseklik takıyor."
+    "Havadaki topun arkasında beyaz iz kalmıyor. Rakibin sopasındaki ve tekrarlardaki açık renkli izler de kalktı.",
+    "Vururken skor tabelası dikey duruyor: sağ elli vurucunun kaskı ve omzu açıkta kalıyor.",
+    "Vuruş kartındaki sopa, topa vuran oyuncunun eline göre duruyor. Sırada öbür elli bir vurucu varken artık ters dönmüyor.",
+    "Spikerin cümleleri oyunda olanla uyuşuyor: zayıf vuruşa \"sert\", ortadan geçen atışa \"köşede\" demiyor, \"Devreyi kurtardılar\" sözünü yalnız devre bitince söylüyor.",
+    "Kayan koşucu kaleye hızını kesmeden giriyor. Koşarken dizler, savuruştan sonra dirsekler bir anda sıçramıyor.",
+    "Zıplayan savunmacının ve işaret veren hakemin kolu savrulmuyor. Home run'dan sonraki alkış göğsün önünde."
   ],
   "notlarEn": [
-    "The catcher squats right behind the target and no longer stretches a leg out to the side. The mitt faces the pitcher at every target.",
-    "Players no longer turn on the spot with many tiny steps: they follow the ball with the head first, then turn in a step or two.",
-    "If you press for a pitch too early, the press is not lost. The pitch starts by itself once everyone is in place.",
-    "The umpire's hands sit naturally on the hips. The same goes for players who stand that way.",
-    "The batter's helmet has a guard on the cheek that faces the pitcher. Some batters also wear a guard on the front elbow."
+    "The ball no longer leaves a white trail in the air. The pale trails on the opponent's bat and in replays are gone too.",
+    "While you bat, the scoreboard stands upright, so a right-handed batter's helmet and shoulder stay in view.",
+    "The bat on the hit card now matches the hitter. It no longer flips when the next batter bats from the other side.",
+    "The announcer matches what happened: no more \"hit hard\" for a soft one or \"the corner\" for a pitch down the middle, and the defense only gets out of the inning when it is really over.",
+    "A sliding runner no longer slows down for a moment on the way in. Knees no longer jump while running, and elbows no longer jump after a swing.",
+    "The arm of a leaping fielder and of a signaling umpire no longer whips around. Clapping after a home run is now done in front of the chest."
   ]
 }
