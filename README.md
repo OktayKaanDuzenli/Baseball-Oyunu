@@ -4,10 +4,10 @@ Atıcı ve vurucu düellosuna odaklı üç boyutlu beyzbol oyunu. Atıcıyken at
 
 *A 3D baseball game built around the duel between pitcher and batter, in Turkish and English. To play in English, open the game and choose English under Ayarlar, Dil / Language.*
 
-Şu anki sürüm: **3.10.1**
+Şu anki sürüm: **3.10.2**
 
 ## Bu sayfada ne var
-- `oyun-3.10.1.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.10.2.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -19,6 +19,13 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.10.2**
+- Tutucu hedefin tam arkasına çömeliyor, bacağı yana uzanmıyor. Eldiveni bütün hedef yerlerinde atıcıya bakıyor.
+- Oyuncular olduğu yerde küçük küçük basarak dönmüyor: topu önce başlarıyla izliyor, sonra bir iki adımda dönüyor.
+- Atışa erken basarsan basışın kaybolmuyor. Herkes yerini alınca atış kendisi başlıyor.
+- Hakemin elleri beline düzgün oturuyor. Elini beline koyan oyuncularda da öyle.
+- Vurucunun kaskında, atıcıya bakan yanağı koruyan bir parça var. Bazı vurucular ön dirseğine dirseklik takıyor.
+
 **3.10.1**
 - Hareketlerin ortak temeli yenilendi: kollar artık gerçek kayıtlardaki kadar açılıyor, koşarken her adımda sallanıyor. Hep bükük duran dirseklerin nedeni buydu.
 - Savuruşta kollar topa uzanıyor, sopa bırakılırken el ve dirsek titremiyor. Kolların bedenin içine girdiği kareler 30 kat azaldı.
@@ -39,13 +46,6 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22
 - Her atış kendi yerinde kırılıyor: Cutter ve Splitter son anda, sert. Curveball ve Sweeper baştan, geniş.
 - Sahanın sol ve sağ ucundaki boşluklar kapandı: top artık gördüğün duvardan sekiyor, savunmacı duvarın içine girmiyor.
 - Deniz kenarındaki statlarda ışık kuleleri rıhtımın üstünde duruyor. Alçak güneşte bembeyaz parlayan yan duvar, topuklu gibi duran ayakkabı ve formayla kemer arasındaki açıklık da düzeldi.
-
-**3.9.1**
-- Oyuncuların kolları artık hep bükük durmuyor: savunmacılar ve hakemler kollarını yanda rahat sarkıtıyor, işaret verirken kol düz uzanıyor.
-- Tutucu bir kez yerleşiyor, tek bir yer gösteriyor ve top gelene kadar eldivenini orada tutuyor.
-- Vuruş kamerası tutucunun göz hizasına indi: düz gelen top ekranda aynı yükseklikte kalıyor, aşağı kırılan topun düşüşü açıkça görünüyor.
-- Savunmacıların atışı baştan yapıldı: önce adım ve kalça, sonra omuz ve kol dönüyor, el topu en hızlı anında bırakıyor. Yakına yumuşak atıyorlar.
-- Hızlı top adı geri geldi, her atıcıda var ve düğmelerde ilk sırada. İki dikişli top ayrı bir atış olarak duruyor.
 
 ## Kaynaklar
 Oyunda three.js, Saira ve Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, lamont-media'nın taradığı beyzbol eldiveni, Poly Haven dokuları ve manzaraları ile Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.

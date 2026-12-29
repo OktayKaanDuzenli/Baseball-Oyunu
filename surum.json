@@ -1,23 +1,21 @@
 {
-  "surum": "3.10.1",
-  "dosya": "oyun-3.10.1.html",
-  "boyut": 22266661,
-  "sha256": "6670fb3a153b3607a25cb7ae2196e0132d0f96bf2bf7b6fe1a1c2687c79ab4bb",
+  "surum": "3.10.2",
+  "dosya": "oyun-3.10.2.html",
+  "boyut": 22276761,
+  "sha256": "00e60d99c5450b0dc67c359e97184685aae8992e12e5b2590a12a395bae99cbe",
   "kabuk": "3.5.1",
   "notlar": [
-    "Hareketlerin ortak temeli yenilendi: kollar artık gerçek kayıtlardaki kadar açılıyor, koşarken her adımda sallanıyor. Hep bükük duran dirseklerin nedeni buydu.",
-    "Savuruşta kollar topa uzanıyor, sopa bırakılırken el ve dirsek titremiyor. Kolların bedenin içine girdiği kareler 30 kat azaldı.",
-    "Savunmacılar koşarken eğiliyor, topu alıyor ve doğrulurken atıyor. Top eldivenin cebine oturuyor ve atan ele kadar orada kalıyor. Tutucu alçak atışta topun önüne iniyor.",
-    "Kayma gerçek kayıttan baştan yapıldı. Savunmacı kayan koşucuya eldiveniyle dokunuyor, dalan oyuncu topu cebinde tutuyor.",
-    "Koşuda diz yana savrulmuyor, ayak yere çakılmıyor. Koşan oyuncu birkaç adımda yavaşlıyor. Atış aralarında yerine kayarak değil yürüyerek dönüyor.",
-    "Vuruş kamerası strike zone'un ortasından bakıyor, zone biraz daha büyük görünüyor. Vuruşun zorluğu aynı."
+    "Tutucu hedefin tam arkasına çömeliyor, bacağı yana uzanmıyor. Eldiveni bütün hedef yerlerinde atıcıya bakıyor.",
+    "Oyuncular olduğu yerde küçük küçük basarak dönmüyor: topu önce başlarıyla izliyor, sonra bir iki adımda dönüyor.",
+    "Atışa erken basarsan basışın kaybolmuyor. Herkes yerini alınca atış kendisi başlıyor.",
+    "Hakemin elleri beline düzgün oturuyor. Elini beline koyan oyuncularda da öyle.",
+    "Vurucunun kaskında, atıcıya bakan yanağı koruyan bir parça var. Bazı vurucular ön dirseğine dirseklik takıyor."
   ],
   "notlarEn": [
-    "The base under every movement is new: arms now open as far as in real recordings and swing with each stride. That was why elbows always looked bent.",
-    "In the swing the arms reach for the ball, and hand and elbow no longer tremble as the bat is dropped. Frames where an arm cuts into the body are 30 times fewer.",
-    "Fielders bend on the run, take the ball and throw as they come up. The ball sits in the pocket and stays there until the throwing hand takes it. The catcher drops in front of low pitches.",
-    "Slides are rebuilt from a real recording. The fielder tags the sliding runner with the glove, and a diving player holds the ball in the pocket.",
-    "Knees no longer flick sideways and feet no longer snap to the ground. Running players slow down over a few steps. Between pitches they walk back instead of gliding.",
-    "The batting camera looks from the middle of the strike zone and the zone appears a little larger. Hitting is as hard as before."
+    "The catcher squats right behind the target and no longer stretches a leg out to the side. The mitt faces the pitcher at every target.",
+    "Players no longer turn on the spot with many tiny steps: they follow the ball with the head first, then turn in a step or two.",
+    "If you press for a pitch too early, the press is not lost. The pitch starts by itself once everyone is in place.",
+    "The umpire's hands sit naturally on the hips. The same goes for players who stand that way.",
+    "The batter's helmet has a guard on the cheek that faces the pitcher. Some batters also wear a guard on the front elbow."
   ]
 }
