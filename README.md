@@ -4,10 +4,10 @@ Atıcı ve vurucu düellosuna odaklı üç boyutlu beyzbol oyunu. Atıcıyken at
 
 *A 3D baseball game built around the duel between pitcher and batter, in Turkish and English. To play in English, open the game and choose English under Ayarlar, Dil / Language.*
 
-Şu anki sürüm: **3.10.3**
+Şu anki sürüm: **3.10.4**
 
 ## Bu sayfada ne var
-- `oyun-3.10.3.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.10.4.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -19,6 +19,15 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.10.4**
+- Koşarken çömelip topa ya da koşucuya uzanan savunmacının bacağı havaya savrulmuyor, dizi ters dönmüyor. Yan adımdan koşuya da düzgün geçiyor.
+- Kaleye balıklama dönen koşucu ve dalıştan kalkan savunmacı yerden düzgün kalkıyor. Kalçaları eskiden bir anda yükseliyordu.
+- Koşucuya dokunan savunmacının eldiveni hep önünde kalıyor, boş eli de dizinde duruyor.
+- Ağır çekimde çok seyrek çıkan bir hata düzeldi: bir oyuncunun bedeni bir anda bozulup öyle kalabiliyordu.
+- Saha hakemi koşan oyuncunun yolundan önceden çekiliyor. Art arda iki karar verirken kolu bir işaretten ötekine düzgün geçiyor.
+- Tutucu işaret verirken eli uyluğunun içinden geçmiyor. Topu tutup hemen atan atıcının kolu savrulmuyor.
+- "Strikeout" yazısı sıradaki vurucu gelince atış türlerini kapatmıyor. Küçük pencerede oyuncu kartları atış türlerinin üstünde duruyor.
+
 **3.10.3**
 - Havadaki topun arkasında beyaz iz kalmıyor. Rakibin sopasındaki ve tekrarlardaki açık renkli izler de kalktı.
 - Vururken skor tabelası dikey duruyor: sağ elli vurucunun kaskı ve omzu açıkta kalıyor.
@@ -41,12 +50,6 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22
 - Kayma gerçek kayıttan baştan yapıldı. Savunmacı kayan koşucuya eldiveniyle dokunuyor, dalan oyuncu topu cebinde tutuyor.
 - Koşuda diz yana savrulmuyor, ayak yere çakılmıyor. Koşan oyuncu birkaç adımda yavaşlıyor. Atış aralarında yerine kayarak değil yürüyerek dönüyor.
 - Vuruş kamerası strike zone'un ortasından bakıyor, zone biraz daha büyük görünüyor. Vuruşun zorluğu aynı.
-
-**3.10.0**
-- Yeni tekrar, "Aynı yol, iki atış": strikeout'tan sonra zaman vurucunun karar anında donuyor, kamera havadaki iki topun çevresini dolaşıyor.
-- İki top o ana kadar aynı yoldan geliyor, sonra ayrılıyor. Aradaki farkı santim santim görüyorsun. Tıklayınca geçer.
-- Vuran sensen bir dahakine ne yapacağını da söylüyor: biraz bekle ya da sopayı erken başlat.
-- Tekrar biterken kamera artık bir an için başka yere sıçramıyor.
 
 ## Kaynaklar
 Oyunda three.js, Saira ve Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, lamont-media'nın taradığı beyzbol eldiveni, Poly Haven dokuları ve manzaraları ile Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.

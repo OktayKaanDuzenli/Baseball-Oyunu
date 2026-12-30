@@ -1,23 +1,25 @@
 {
-  "surum": "3.10.3",
-  "dosya": "oyun-3.10.3.html",
-  "boyut": 22282647,
-  "sha256": "377d12a502e87ffe0d0f8cfcd89104c17bc31719a87b7ec5727eca551b8e3d2e",
+  "surum": "3.10.4",
+  "dosya": "oyun-3.10.4.html",
+  "boyut": 22286818,
+  "sha256": "1bc96c5f077b8b6a55893d2b40ee3a5282f233b8c45c18af3aece7acb1c1188f",
   "kabuk": "3.5.1",
   "notlar": [
-    "Havadaki topun arkasında beyaz iz kalmıyor. Rakibin sopasındaki ve tekrarlardaki açık renkli izler de kalktı.",
-    "Vururken skor tabelası dikey duruyor: sağ elli vurucunun kaskı ve omzu açıkta kalıyor.",
-    "Vuruş kartındaki sopa, topa vuran oyuncunun eline göre duruyor. Sırada öbür elli bir vurucu varken artık ters dönmüyor.",
-    "Spikerin cümleleri oyunda olanla uyuşuyor: zayıf vuruşa \"sert\", ortadan geçen atışa \"köşede\" demiyor, \"Devreyi kurtardılar\" sözünü yalnız devre bitince söylüyor.",
-    "Kayan koşucu kaleye hızını kesmeden giriyor. Koşarken dizler, savuruştan sonra dirsekler bir anda sıçramıyor.",
-    "Zıplayan savunmacının ve işaret veren hakemin kolu savrulmuyor. Home run'dan sonraki alkış göğsün önünde."
+    "Koşarken çömelip topa ya da koşucuya uzanan savunmacının bacağı havaya savrulmuyor, dizi ters dönmüyor. Yan adımdan koşuya da düzgün geçiyor.",
+    "Kaleye balıklama dönen koşucu ve dalıştan kalkan savunmacı yerden düzgün kalkıyor. Kalçaları eskiden bir anda yükseliyordu.",
+    "Koşucuya dokunan savunmacının eldiveni hep önünde kalıyor, boş eli de dizinde duruyor.",
+    "Ağır çekimde çok seyrek çıkan bir hata düzeldi: bir oyuncunun bedeni bir anda bozulup öyle kalabiliyordu.",
+    "Saha hakemi koşan oyuncunun yolundan önceden çekiliyor. Art arda iki karar verirken kolu bir işaretten ötekine düzgün geçiyor.",
+    "Tutucu işaret verirken eli uyluğunun içinden geçmiyor. Topu tutup hemen atan atıcının kolu savrulmuyor.",
+    "\"Strikeout\" yazısı sıradaki vurucu gelince atış türlerini kapatmıyor. Küçük pencerede oyuncu kartları atış türlerinin üstünde duruyor."
   ],
   "notlarEn": [
-    "The ball no longer leaves a white trail in the air. The pale trails on the opponent's bat and in replays are gone too.",
-    "While you bat, the scoreboard stands upright, so a right-handed batter's helmet and shoulder stay in view.",
-    "The bat on the hit card now matches the hitter. It no longer flips when the next batter bats from the other side.",
-    "The announcer matches what happened: no more \"hit hard\" for a soft one or \"the corner\" for a pitch down the middle, and the defense only gets out of the inning when it is really over.",
-    "A sliding runner no longer slows down for a moment on the way in. Knees no longer jump while running, and elbows no longer jump after a swing.",
-    "The arm of a leaping fielder and of a signaling umpire no longer whips around. Clapping after a home run is now done in front of the chest."
+    "When a fielder crouches on the run to reach for the ball or a runner, the leg no longer flies up and the knee no longer flips. Going from a side step into a run is smooth too.",
+    "A runner diving back to the base and a fielder getting up from a dive now rise smoothly. Their hips used to pop up all at once.",
+    "When a fielder tags a runner, the glove stays in front of the body and the bare hand rests on the knee.",
+    "Fixed a very rare slow motion bug that could break a player's body and leave it that way.",
+    "Field umpires now step out of a runner's way early. When they make two calls in a row, the arm moves smoothly from one signal to the next.",
+    "The catcher's hand no longer passes through the thigh when giving signs. A pitcher who catches the ball and throws right away no longer whips the arm.",
+    "The \"Strikeout\" banner no longer covers the pitch types when the next batter comes up. In a small window, the player cards now sit above the pitch types."
   ]
 }
