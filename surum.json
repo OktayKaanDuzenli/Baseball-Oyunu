@@ -1,25 +1,27 @@
 {
-  "surum": "3.10.4",
-  "dosya": "oyun-3.10.4.html",
-  "boyut": 22286818,
-  "sha256": "1bc96c5f077b8b6a55893d2b40ee3a5282f233b8c45c18af3aece7acb1c1188f",
+  "surum": "3.11.0",
+  "dosya": "oyun-3.11.0.html",
+  "boyut": 22305969,
+  "sha256": "4c0ae0cdf4cd096502bf7106b4451977f9bcb3c1c515b4b72d9b893f8632df45",
   "kabuk": "3.5.1",
   "notlar": [
-    "Koşarken çömelip topa ya da koşucuya uzanan savunmacının bacağı havaya savrulmuyor, dizi ters dönmüyor. Yan adımdan koşuya da düzgün geçiyor.",
-    "Kaleye balıklama dönen koşucu ve dalıştan kalkan savunmacı yerden düzgün kalkıyor. Kalçaları eskiden bir anda yükseliyordu.",
-    "Koşucuya dokunan savunmacının eldiveni hep önünde kalıyor, boş eli de dizinde duruyor.",
-    "Ağır çekimde çok seyrek çıkan bir hata düzeldi: bir oyuncunun bedeni bir anda bozulup öyle kalabiliyordu.",
-    "Saha hakemi koşan oyuncunun yolundan önceden çekiliyor. Art arda iki karar verirken kolu bir işaretten ötekine düzgün geçiyor.",
-    "Tutucu işaret verirken eli uyluğunun içinden geçmiyor. Topu tutup hemen atan atıcının kolu savrulmuyor.",
-    "\"Strikeout\" yazısı sıradaki vurucu gelince atış türlerini kapatmıyor. Küçük pencerede oyuncu kartları atış türlerinin üstünde duruyor."
+    "Kaleye kayan koşucu ile eldiven arasında gördüğün neyse karar da o. Eldiven önce değdiyse out, el ya da ayak kaleye önce değdiyse güvende.",
+    "Yakın oyunda kamera kaleye yaklaşıyor. Ardından ağır çekim tekrar geliyor, ilk temasta duruyor ve kimin önce değdiğini yazıyor.",
+    "Çite giden ya da dış sahacıların arasından geçen vuruşta vurucu ikinci kaleye sormadan varıyor. Öndeki koşucu da yolu tıkamadan bir kale daha gidiyor.",
+    "\"Tıkla, bir kale daha gitsin\" sorusu yalnız şans %80 ve üstündeyken çıkıyor. Kale çalma düğmesi de öyle. Rakip de aynı kuralla koşuyor.",
+    "Atarken ve vururken oyunu bekleten işler yükleme ekranına alındı, savuruşun hesabı karelere bölündü. Yine takılırsa Ayarlar'da \"Takılma notunu kopyala\" düğmesi nedenini yazıyor, not yalnız bilgisayarında duruyor.",
+    "Topu çitin dibinde alan dış sahacı yerinde beklemiyor, topla birkaç adım içeri koşup atıyor. Tutucunun ikinci kaleye atışı da gerçek süresine geldi.",
+    "Koşucular geçtikleri ve durdukları kaleye gerçekten basıyor. Eskiden birinci kalenin yanından geçiyorlardı.",
+    "Savunmacı koşucuya yolun yanında durarak dokunuyor, eldiveni kalenin önünde bekliyor."
   ],
   "notlarEn": [
-    "When a fielder crouches on the run to reach for the ball or a runner, the leg no longer flies up and the knee no longer flips. Going from a side step into a run is smooth too.",
-    "A runner diving back to the base and a fielder getting up from a dive now rise smoothly. Their hips used to pop up all at once.",
-    "When a fielder tags a runner, the glove stays in front of the body and the bare hand rests on the knee.",
-    "Fixed a very rare slow motion bug that could break a player's body and leave it that way.",
-    "Field umpires now step out of a runner's way early. When they make two calls in a row, the arm moves smoothly from one signal to the next.",
-    "The catcher's hand no longer passes through the thigh when giving signs. A pitcher who catches the ball and throws right away no longer whips the arm.",
-    "The \"Strikeout\" banner no longer covers the pitch types when the next batter comes up. In a small window, the player cards now sit above the pitch types."
+    "On a slide, the call now matches what you see. If the glove touches first the runner is out, and if the hand or foot touches the base first the runner is safe.",
+    "On a close play the camera moves in on the base. A slow motion replay follows, stops at the first touch and tells you who touched first.",
+    "On a hit to the wall or through the gap, the batter takes second without asking. The runner ahead also takes one more base, so the path stays clear.",
+    "The \"click to send the runner\" prompt appears only when the odds are 80% or better. So does the steal button. The other team runs by the same rule.",
+    "Work that used to hold up the game while you pitch or bat now happens on the loading screen, and the swing is calculated across several frames. If it still stutters, \"Copy the stutter log\" in Settings shows why. The note stays on your computer only.",
+    "An outfielder who gets the ball at the wall no longer stands still. They run in a few steps and throw. The catcher's throw to second takes a realistic time too.",
+    "Runners now really step on the bases they pass and stop at. They used to run past the side of first base.",
+    "Fielders now tag a runner from beside the path, with the glove waiting in front of the base."
   ]
 }

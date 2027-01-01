@@ -4,10 +4,10 @@ Atıcı ve vurucu düellosuna odaklı üç boyutlu beyzbol oyunu. Atıcıyken at
 
 *A 3D baseball game built around the duel between pitcher and batter, in Turkish and English. To play in English, open the game and choose English under Ayarlar, Dil / Language.*
 
-Şu anki sürüm: **3.10.4**
+Şu anki sürüm: **3.11.0**
 
 ## Bu sayfada ne var
-- `oyun-3.10.4.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.11.0.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -19,6 +19,16 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.11.0**
+- Kaleye kayan koşucu ile eldiven arasında gördüğün neyse karar da o. Eldiven önce değdiyse out, el ya da ayak kaleye önce değdiyse güvende.
+- Yakın oyunda kamera kaleye yaklaşıyor. Ardından ağır çekim tekrar geliyor, ilk temasta duruyor ve kimin önce değdiğini yazıyor.
+- Çite giden ya da dış sahacıların arasından geçen vuruşta vurucu ikinci kaleye sormadan varıyor. Öndeki koşucu da yolu tıkamadan bir kale daha gidiyor.
+- "Tıkla, bir kale daha gitsin" sorusu yalnız şans %80 ve üstündeyken çıkıyor. Kale çalma düğmesi de öyle. Rakip de aynı kuralla koşuyor.
+- Atarken ve vururken oyunu bekleten işler yükleme ekranına alındı, savuruşun hesabı karelere bölündü. Yine takılırsa Ayarlar'da "Takılma notunu kopyala" düğmesi nedenini yazıyor, not yalnız bilgisayarında duruyor.
+- Topu çitin dibinde alan dış sahacı yerinde beklemiyor, topla birkaç adım içeri koşup atıyor. Tutucunun ikinci kaleye atışı da gerçek süresine geldi.
+- Koşucular geçtikleri ve durdukları kaleye gerçekten basıyor. Eskiden birinci kalenin yanından geçiyorlardı.
+- Savunmacı koşucuya yolun yanında durarak dokunuyor, eldiveni kalenin önünde bekliyor.
+
 **3.10.4**
 - Koşarken çömelip topa ya da koşucuya uzanan savunmacının bacağı havaya savrulmuyor, dizi ters dönmüyor. Yan adımdan koşuya da düzgün geçiyor.
 - Kaleye balıklama dönen koşucu ve dalıştan kalkan savunmacı yerden düzgün kalkıyor. Kalçaları eskiden bir anda yükseliyordu.
@@ -42,14 +52,6 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22
 - Atışa erken basarsan basışın kaybolmuyor. Herkes yerini alınca atış kendisi başlıyor.
 - Hakemin elleri beline düzgün oturuyor. Elini beline koyan oyuncularda da öyle.
 - Vurucunun kaskında, atıcıya bakan yanağı koruyan bir parça var. Bazı vurucular ön dirseğine dirseklik takıyor.
-
-**3.10.1**
-- Hareketlerin ortak temeli yenilendi: kollar artık gerçek kayıtlardaki kadar açılıyor, koşarken her adımda sallanıyor. Hep bükük duran dirseklerin nedeni buydu.
-- Savuruşta kollar topa uzanıyor, sopa bırakılırken el ve dirsek titremiyor. Kolların bedenin içine girdiği kareler 30 kat azaldı.
-- Savunmacılar koşarken eğiliyor, topu alıyor ve doğrulurken atıyor. Top eldivenin cebine oturuyor ve atan ele kadar orada kalıyor. Tutucu alçak atışta topun önüne iniyor.
-- Kayma gerçek kayıttan baştan yapıldı. Savunmacı kayan koşucuya eldiveniyle dokunuyor, dalan oyuncu topu cebinde tutuyor.
-- Koşuda diz yana savrulmuyor, ayak yere çakılmıyor. Koşan oyuncu birkaç adımda yavaşlıyor. Atış aralarında yerine kayarak değil yürüyerek dönüyor.
-- Vuruş kamerası strike zone'un ortasından bakıyor, zone biraz daha büyük görünüyor. Vuruşun zorluğu aynı.
 
 ## Kaynaklar
 Oyunda three.js, Saira ve Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, lamont-media'nın taradığı beyzbol eldiveni, Poly Haven dokuları ve manzaraları ile Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.
