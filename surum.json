@@ -1,27 +1,31 @@
 {
-  "surum": "3.11.0",
-  "dosya": "oyun-3.11.0.html",
-  "boyut": 22305969,
-  "sha256": "4c0ae0cdf4cd096502bf7106b4451977f9bcb3c1c515b4b72d9b893f8632df45",
+  "surum": "3.12.0",
+  "dosya": "oyun-3.12.0.html",
+  "boyut": 22450892,
+  "sha256": "e8eb80c858fbb426b7e2346001f44563803dfe04c28719d4c7f25ced9373ad77",
   "kabuk": "3.5.1",
   "notlar": [
-    "Kaleye kayan koşucu ile eldiven arasında gördüğün neyse karar da o. Eldiven önce değdiyse out, el ya da ayak kaleye önce değdiyse güvende.",
-    "Yakın oyunda kamera kaleye yaklaşıyor. Ardından ağır çekim tekrar geliyor, ilk temasta duruyor ve kimin önce değdiğini yazıyor.",
-    "Çite giden ya da dış sahacıların arasından geçen vuruşta vurucu ikinci kaleye sormadan varıyor. Öndeki koşucu da yolu tıkamadan bir kale daha gidiyor.",
-    "\"Tıkla, bir kale daha gitsin\" sorusu yalnız şans %80 ve üstündeyken çıkıyor. Kale çalma düğmesi de öyle. Rakip de aynı kuralla koşuyor.",
-    "Atarken ve vururken oyunu bekleten işler yükleme ekranına alındı, savuruşun hesabı karelere bölündü. Yine takılırsa Ayarlar'da \"Takılma notunu kopyala\" düğmesi nedenini yazıyor, not yalnız bilgisayarında duruyor.",
-    "Topu çitin dibinde alan dış sahacı yerinde beklemiyor, topla birkaç adım içeri koşup atıyor. Tutucunun ikinci kaleye atışı da gerçek süresine geldi.",
-    "Koşucular geçtikleri ve durdukları kaleye gerçekten basıyor. Eskiden birinci kalenin yanından geçiyorlardı.",
-    "Savunmacı koşucuya yolun yanında durarak dokunuyor, eldiveni kalenin önünde bekliyor."
+    "Menü baştan yapıldı. Ana menü, takım seçimi, maç kartı, ayarlar, duraklatma, sezon ve maç sonu artık tek bir görünümde, arkalarında canlı stat var.",
+    "Maçtan önce iki takım karşı karşıya geliyor. Armaları, güçleri ve kadroları yan yana duruyor.",
+    "Yarım kalan maçın ana menüde ilk sırada, skoruyla bekliyor.",
+    "Bütün menüler fareyle, ok tuşlarıyla ya da oyun koluyla geziliyor. Alttaki şerit hangi tuşun ne yaptığını yazıyor.",
+    "Topa yetişmek için sağa ya da sola atlayan savunmacı artık gerçekten yana atlıyor. Öne atlayışı yalnız top önündeyken yapıyor.",
+    "Vuruş işareti artık içi boş, ince çizgili bir sopa. Ortasındaki küçük işaret sopanın en iyi yerini gösteriyor.",
+    "Atıştan önceki sarı gösterge birden silinmiyor, küçülerek kayboluyor.",
+    "Vuruştan sonra çıkan kart da aynı sopayı gösteriyor. Topun sopanın neresine geldiğini resim de yazı da aynı söylüyor.",
+    "Kaleye koşan savunmacı atışı geri geri giderek almıyor. Topu çitte alan dış sahacı da geriye kaymıyor, durup dönüyor ve içeri koşuyor.",
+    "Saha hakemleri topa koşan ya da atlayan savunmacının yolundan çekiliyor."
   ],
   "notlarEn": [
-    "On a slide, the call now matches what you see. If the glove touches first the runner is out, and if the hand or foot touches the base first the runner is safe.",
-    "On a close play the camera moves in on the base. A slow motion replay follows, stops at the first touch and tells you who touched first.",
-    "On a hit to the wall or through the gap, the batter takes second without asking. The runner ahead also takes one more base, so the path stays clear.",
-    "The \"click to send the runner\" prompt appears only when the odds are 80% or better. So does the steal button. The other team runs by the same rule.",
-    "Work that used to hold up the game while you pitch or bat now happens on the loading screen, and the swing is calculated across several frames. If it still stutters, \"Copy the stutter log\" in Settings shows why. The note stays on your computer only.",
-    "An outfielder who gets the ball at the wall no longer stands still. They run in a few steps and throw. The catcher's throw to second takes a realistic time too.",
-    "Runners now really step on the bases they pass and stop at. They used to run past the side of first base.",
-    "Fielders now tag a runner from beside the path, with the glove waiting in front of the base."
+    "The menus are all new. The main menu, team select, match card, settings, pause, season and final score share one look, with the live ballpark behind them.",
+    "Before a game the two teams face off, with crests, ratings and lineups side by side.",
+    "An unfinished game is now the first tile on the main menu, with its score.",
+    "You can go through every menu with the mouse, the arrow keys or a controller. The strip at the bottom shows what each key does.",
+    "A fielder who dives left or right now really dives sideways. The forward dive is used only when the ball is in front.",
+    "The batting cursor is now a see-through bat drawn with a thin line. The small mark in the middle shows the sweet spot.",
+    "The yellow pitch marker before the throw no longer vanishes at once. It shrinks away.",
+    "The card after your swing shows the same bat. The picture and the words now agree on where the ball met it.",
+    "A fielder running to a base no longer takes the throw while running backwards. An outfielder who gets the ball at the wall no longer slides back, they stop, turn and run in.",
+    "Base umpires move out of the way of a fielder who runs or dives for the ball."
   ]
 }

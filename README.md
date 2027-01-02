@@ -4,10 +4,10 @@ Atıcı ve vurucu düellosuna odaklı üç boyutlu beyzbol oyunu. Atıcıyken at
 
 *A 3D baseball game built around the duel between pitcher and batter, in Turkish and English. To play in English, open the game and choose English under Ayarlar, Dil / Language.*
 
-Şu anki sürüm: **3.11.0**
+Şu anki sürüm: **3.12.0**
 
 ## Bu sayfada ne var
-- `oyun-3.11.0.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
+- `oyun-3.12.0.html`: oyunun tamamı. İndirip çift tıklarsan tarayıcıda açılır, internet istemez.
 - `surum.json`: Windows uygulamasının baktığı sürüm bilgisi.
 - `LISANSLAR.txt`: oyunda kullanılan parçaların kaynakları ve lisans metinleri.
 
@@ -19,6 +19,18 @@ Uygulamanın zip'i bu repoda durmuyor. Oyunu denemek için yukarıdaki html dosy
 Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22 MB'lık oyun dosyasını indirir, dosyanın doğru indiğini denetler ve bir sonraki açılışta ya da menüde "Şimdi geç" deyince onu açar. Kayıtlar kalır. Yeni sürüm bilgisayarda açılmazsa uygulama kendiliğinden öncekine döner. Yeni zip yalnızca uygulamanın kendisi değişirse gerekir, o zaman oyun bunu söyler.
 
 ## Yenilikler
+**3.12.0**
+- Menü baştan yapıldı. Ana menü, takım seçimi, maç kartı, ayarlar, duraklatma, sezon ve maç sonu artık tek bir görünümde, arkalarında canlı stat var.
+- Maçtan önce iki takım karşı karşıya geliyor. Armaları, güçleri ve kadroları yan yana duruyor.
+- Yarım kalan maçın ana menüde ilk sırada, skoruyla bekliyor.
+- Bütün menüler fareyle, ok tuşlarıyla ya da oyun koluyla geziliyor. Alttaki şerit hangi tuşun ne yaptığını yazıyor.
+- Topa yetişmek için sağa ya da sola atlayan savunmacı artık gerçekten yana atlıyor. Öne atlayışı yalnız top önündeyken yapıyor.
+- Vuruş işareti artık içi boş, ince çizgili bir sopa. Ortasındaki küçük işaret sopanın en iyi yerini gösteriyor.
+- Atıştan önceki sarı gösterge birden silinmiyor, küçülerek kayboluyor.
+- Vuruştan sonra çıkan kart da aynı sopayı gösteriyor. Topun sopanın neresine geldiğini resim de yazı da aynı söylüyor.
+- Kaleye koşan savunmacı atışı geri geri giderek almıyor. Topu çitte alan dış sahacı da geriye kaymıyor, durup dönüyor ve içeri koşuyor.
+- Saha hakemleri topa koşan ya da atlayan savunmacının yolundan çekiliyor.
+
 **3.11.0**
 - Kaleye kayan koşucu ile eldiven arasında gördüğün neyse karar da o. Eldiven önce değdiyse out, el ya da ayak kaleye önce değdiyse güvende.
 - Yakın oyunda kamera kaleye yaklaşıyor. Ardından ağır çekim tekrar geliyor, ilk temasta duruyor ve kimin önce değdiğini yazıyor.
@@ -46,12 +58,5 @@ Uygulama açıldığında bu sayfadaki sürüme bakar. Yenisi varsa yalnızca 22
 - Kayan koşucu kaleye hızını kesmeden giriyor. Koşarken dizler, savuruştan sonra dirsekler bir anda sıçramıyor.
 - Zıplayan savunmacının ve işaret veren hakemin kolu savrulmuyor. Home run'dan sonraki alkış göğsün önünde.
 
-**3.10.2**
-- Tutucu hedefin tam arkasına çömeliyor, bacağı yana uzanmıyor. Eldiveni bütün hedef yerlerinde atıcıya bakıyor.
-- Oyuncular olduğu yerde küçük küçük basarak dönmüyor: topu önce başlarıyla izliyor, sonra bir iki adımda dönüyor.
-- Atışa erken basarsan basışın kaybolmuyor. Herkes yerini alınca atış kendisi başlıyor.
-- Hakemin elleri beline düzgün oturuyor. Elini beline koyan oyuncularda da öyle.
-- Vurucunun kaskında, atıcıya bakan yanağı koruyan bir parça var. Bazı vurucular ön dirseğine dirseklik takıyor.
-
 ## Kaynaklar
-Oyunda three.js, Saira ve Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, lamont-media'nın taradığı beyzbol eldiveni, Poly Haven dokuları ve manzaraları ile Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.
+Oyunda three.js, Archivo, Yellowtail ve Barlow yazı tipleri, Microsoft Rocketbox insan modelleri, Adobe Mixamo ve Carnegie Mellon Üniversitesi hareketleri, lamont-media'nın taradığı beyzbol eldiveni, Poly Haven dokuları ve manzaraları ile Freesound kayıtları kullanıldı. Hangisinin hangi izinle kullanıldığı `LISANSLAR.txt` içinde yazıyor. Bu adlar yalnızca kaynak göstermek için geçiyor, sahiplerinin bu oyunla bir ilgisi yok. Takımlar, oyuncular, armalar ve duvardaki reklamlar uydurmadır.
